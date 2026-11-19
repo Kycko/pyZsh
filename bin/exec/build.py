@@ -424,6 +424,7 @@ class Globals():  # глобальные (для этого скрипта) пе
     self.errors = [
       'C compiler cannot create executables',
       'cannot find package',
+      'command not found',
       'could not find',
       'could not link test program',
       'dependencies are missing:',
