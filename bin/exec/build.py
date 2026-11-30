@@ -434,6 +434,7 @@ class Globals():  # глобальные (для этого скрипта) пе
       #   cp -pr docs/api docs/error-kinds.go ...
       ':error',
       'error:',
+      'failed test',
       'fatal error',
       'no job control',
       'no module named',
